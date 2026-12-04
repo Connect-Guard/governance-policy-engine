@@ -1,3 +1,5 @@
+v1 – baseline VPN/Tor blocking:
+
 {
   "id": "vpn-detection",
   "version": "1.0.0",
